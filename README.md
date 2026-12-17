@@ -216,3 +216,7 @@ Play through the included demos. Load up your own. Write some Atari Basic master
 Enjoy,
 
 rossum
+
+## Android TV / Google TV
+
+The original target is ESP32 hardware with composite video output. An Android TV port is being separated under [`android-tv/`](android-tv/), using Android's Bluetooth HID gamepad input instead of the ESP32-specific Bluetooth stack. See [`android-tv/README.md`](android-tv/README.md) for the architecture, control mapping, and remaining native build steps.
